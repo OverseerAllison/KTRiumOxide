@@ -185,6 +185,18 @@ By submitting a Contribution, the contributor represents that:
 - d. Any known third-party licenses, restrictions, or ownership claims affecting the Contribution have been disclosed to the copyright holder.
 - e. Where the Contribution was created as part of employment, contractual obligations, or other arrangements that may affect ownership, the contributor has obtained the necessary authorization to submit it.
 
+### 9.5 Rejected Contributions
+
+Contributions submitted by You which the copyright holder rejects, declines to accept, or otherwise refuses to incorporate into the Original Work shall remain Your property. You retain the unrestricted right to use, modify, distribute, license, and incorporate such rejected Contributions into Modified Works, forks, or other independent projects, subject to any rights belonging to other contributors or third parties.
+
+Upon rejection of a Contribution, the license and grant of rights provided to the copyright holder under Section 9.2 with respect to that Contribution shall terminate and shall no longer authorize the copyright holder to use, modify, incorporate, distribute, sublicense, or otherwise exploit the rejected Contribution.
+
+Notwithstanding the foregoing, the copyright holder may retain copies of rejected Contributions, including their contents, within version control history, contribution records, backups, archives, or other historical records for administrative, archival, documentation, or legal compliance purposes. Such retention shall not constitute authorization to incorporate, reuse, modify, distribute, sublicense, or otherwise commercially exploit the rejected Contribution.
+
+Where only portions of a submitted Contribution are accepted, this Section shall apply exclusively to the portions expressly rejected or excluded from incorporation into the Original Work. Rights granted under Section 9.2 shall remain applicable to portions expressly accepted and incorporated into the Original Work.
+
+The copyright holder's subsequent independent development, acceptance, or incorporation of code, functionality, or implementations similar in nature to a previously rejected Contribution shall not, by itself, grant the original contributor any ownership, authorship, or other intellectual property rights in such independently developed work where no such rights would otherwise exist. Nothing in this provision authorizes the unauthorized copying or use of the rejected Contribution.
+
 # 10. Termination
 Any rights granted under this License automatically terminate if You materially violate its terms.
 
