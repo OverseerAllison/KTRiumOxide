@@ -7,7 +7,7 @@ Copyright © 2026 Ethan Gibson d/b/a Allison Gibson. All rights reserved.
 In short, KTRium is free to use, modify, redistribute, and build commercial and non-commercial products with, but it cannot be sold or repackaged as a standalone game engine.
 
 Here's what that means:
-- **Use it freely:** You may download, modify, inspect, compile, and use KTRium for personal, educational, reasearch, non-commercial, and comercial purposes.
+- **Use it freely:** You may download, modify, inspect, compile, and use KTRium for personal, educational, research, non-commercial, and commercial purposes.
 - **Make modifications:** You may fork KTRium, modify its source code, and distribute your modified versions, provided you follow the attribution and redistribution requirements.
 - **Share it freely:** You may redistribute the original or modified engine, but you cannot charge people for access to the engine itself.
 - **Make money with it:** You may develop, sell, monetize, and commercially distribute games or other products you make with KTRium. Your products may be proprietary, and you do not owe the KTRium project owner any royalties or revenue share.
@@ -15,10 +15,10 @@ Here's what that means:
 - **Give proper credit:** You must preserve the original copyright notices, acknowledge KTRium, and clearly distinguish your modifications from the original project. You cannot claim to have authored the original KTRium engine.
 - **Respect the project identity:** You may reference KTRium when describing your project's dependencies or origins, but you cannot impersonate the official KTRium project or mislead others using KTRium branding.
 - **Contribute to the project:** You may submit contributions to the official KTRium project. Accepted contributions become part of the Original Work for licensing purpose, while their original authors retain their copyright ownership.
-- **Keep your own work:** You retain ownership of any independenly developed code, assets, and products created using KTRium, subject to the rights and restrictions applicable to any incorporated KTRium components.
+- **Keep your own work:** You retain ownership of any independently developed code, assets, and products created using KTRium, subject to the rights and restrictions applicable to any incorporated KTRium components.
 - **Use at your own risk:** KTRium is provided without warranties, and the copyright holder and contributors are not liable for damages arising from its use, if any.
 
-**You are free to build upon KTRium, learn from it, improvev it, share it, and make money with it if you can. Just don't take the engine itself, repackage it, and sell it as your own.**
+**You are free to build upon KTRium, learn from it, improve it, share it, and make money with it if you can. Just don't take the engine itself, repackage it, and sell it as your own.**
 
 --------
 # 1. Definitions
@@ -54,7 +54,7 @@ You may redistribute the Original Work in source or compiled form, provided that
 - d. The redistributed work is not sold or offered as a paid standalone engine product.
 - e. No representation is made that the redistributed work is an official distribution unless explicitly authorized by the copyright holder.
 
-Redistribution must not misrepresnt origin, authorship, or official status of KTRium.
+Redistribution must not misrepresent origin, authorship, or official status of KTRium.
 
 # 4. Redistribution of Modified Source Code
 You may modify and redistribute KTRium, including through public repositories, forks, mirrors, and other distribution channels, provided that:
@@ -135,7 +135,7 @@ You may not:
 You are encouraged to give Modified Works their own distinct names and branding while maintaining appropriate attribution to KTRium.
 
 # 9. Ownership and Intellectual Property
-KTRium remains the intellectual property of the copyright holder and repsective contributors.
+KTRium remains the intellectual property of the copyright holder and respective contributors.
 
 This License does not transfer ownership of the Original Work to You.
 
@@ -160,7 +160,7 @@ No contributor gains ownership, administrative authority, or control over the of
 By submitting a Contribution for consideration, the contributor grants the copyright holder a worldwide, perpetually, irrevocable, non-exclusive, royalty-free license to:
 - a. Reproduce, use, and incorporate the Contribution into KTRium.
 - b. Modify, adapt, extend, and create derivative works based on the Contribution.
-- c. Combine the Contribution with other portions of KTRium or independenly developed materials.
+- c. Combine the Contribution with other portions of KTRium or independently developed materials.
 - d. Distribute, publish, sublicense, and otherwise make the Contribution available as part of KTRium.
 - e. Include the Contribution in original and subsequent releases of KTRium.
 - f. Redistribute the Contribution under this License and any future version of this License applicable to KTRium.
@@ -171,7 +171,7 @@ These rights shall remain effective regardless of whether the contributor subseq
 ### 9.3 Contributor Ownership and Attribution
 Unless otherwise specified in a written agreement, contributors retain copyright ownership of their original Contributions.
 
-Acceptance and incorporation into KTRium does not, by itself, transfer copyright ownership of a Contribution to the copyright holder. The copyright holder may, at their discretion, acknolwedge contributors through copyright notices, contributors lists, version history, commit history, rewards, or other appropraite mechanisms.
+Acceptance and incorporation into KTRium does not, by itself, transfer copyright ownership of a Contribution to the copyright holder. The copyright holder may, at their discretion, acknowledge contributors through copyright notices, contributors lists, version history, commit history, rewards, or other appropriate mechanisms.
 
 Contributors may continue using, modifying, distributing, and incorporating their own Contributions into other projects, provided they do not infringe upon the rights of other contributors or third parties.
 
