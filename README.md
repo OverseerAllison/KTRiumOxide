@@ -1,2 +1,2 @@
 # KTRiumOxide
-Open-Source 3DS Graphical Game Engine
+Source-Available 3DS Graphical Game Engine
