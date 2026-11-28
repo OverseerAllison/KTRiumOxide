@@ -1,9 +1,11 @@
 # KTRiumOxide Source-Available License (KSAL)
 ## Version 1.0
-Copyright © 2026 Ethan Gibson d/b/a Allison Gibson. All rights reserved.
+Copyright © 2026 Ethan Gibson, professionally known as Allison Gibson. All rights reserved.
 
 # License TL:DR (Non-Legal Summary)
 ### The following is a plain-language summary of this License, provided for convenience only. It is not legally binding and does not replace, modify, or override the actual License terms. In the event of any conflict, the full License takes precedence.
+**KTRium is not open-source as defined by the Open Source Initiative** because KTRium restricts commercial redistribution of the engine itself.
+
 In short, KTRium is free to use, modify, redistribute, and build commercial and non-commercial products with, but it cannot be sold or repackaged as a standalone game engine.
 
 Here's what that means:
